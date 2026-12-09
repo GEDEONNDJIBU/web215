@@ -255,3 +255,8 @@ main figure {
     text-align: center;
     margin: 20px auto;
 }
+/* Match certification links to the footer text */
+footer p a,
+footer p a:visited {
+    color: #a3d977;
+}
