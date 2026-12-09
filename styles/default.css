@@ -249,6 +249,9 @@ h6 {
 }
 /* Center the introduction photograph and caption */
 main figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     margin: 20px auto;
 }
