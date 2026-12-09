@@ -30,7 +30,7 @@ footer {
 
  h1 {
     margin: 0;
-    font-size: 1.8rem;
+    font-size: inherit;
     letter-spacing: 1px;
 }
 
@@ -170,10 +170,10 @@ a:focus-visible {
     outline: 2px solid #ffffff;
     outline-offset: 4px;
 }
-
 /* Responsive Design */
 
 @media screen and (max-width: 600px) {
+
     h1 {
         font-size: 1.3rem;
     }
@@ -187,11 +187,11 @@ a:focus-visible {
         font-size: 0.85rem;
     }
 
-    box-sizing: border-box;
-    width: 94%;
-    margin: 20px auto;
-    padding: 20px;
-
+    main {
+        box-sizing: border-box;
+        width: 94%;
+        margin: 20px auto;
+        padding: 20px;
     }
 
     footer nav {
@@ -203,6 +203,7 @@ a:focus-visible {
         font-size: 1rem;
     }
 }
+
 header nav {
     display: flex;
     justify-content: center;
