@@ -200,4 +200,25 @@ a:focus-visible {
         font-size: 1rem;
     }
 }
+header nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+header nav a {
+    background-color: #a3d977;
+    color: #121212;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    background-color: #3e2723;
+    color: #a3d977;
+}
 
