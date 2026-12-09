@@ -247,4 +247,8 @@ h6 {
     white-space: nowrap;
     margin: 15px 0;
 }
-
+/* Center the introduction photograph and caption */
+main figure {
+    text-align: center;
+    margin: 20px auto;
+}
