@@ -239,4 +239,12 @@ footer p {
     font-size: 0.9rem;
     color: #a3d977;
 }
+/* Introduction display name */
+h6 {
+    font-size: 1.3rem;
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+    white-space: nowrap;
+    margin: 15px 0;
+}
 
