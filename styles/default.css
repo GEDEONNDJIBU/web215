@@ -260,3 +260,7 @@ footer p a,
 footer p a:visited {
     color: #a3d977;
 }
+/* Italicize the photograph caption */
+main figcaption {
+    font-style: italic;
+}
